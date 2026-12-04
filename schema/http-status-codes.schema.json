@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/brandondatasets/http-status-codes/schema/http-status-codes.schema.json",
+  "title": "HTTP Status Codes Dataset",
+  "description": "Schema for an HTTP status codes dataset (100-599) containing numeric codes, official titles, categories, one-line descriptions, and RFC references.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "code",
+      "title",
+      "category",
+      "description",
+      "rfc"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "code": {
+        "type": "integer",
+        "minimum": 100,
+        "maximum": 599
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "Informational",
+          "Successful",
+          "Redirection",
+          "Client Error",
+          "Server Error"
+        ]
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1
+      },
+      "rfc": {
+        "type": "string",
+        "pattern": "^RFC [0-9]+$"
+      }
+    }
+  }
+}

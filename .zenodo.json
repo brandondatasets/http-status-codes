@@ -1,0 +1,30 @@
+{
+  "title": "HTTP Status Codes Dataset",
+  "upload_type": "dataset",
+  "description": "A cleaned, structured open dataset of HTTP status codes (100-599) with official titles, response class categories, one-line descriptions, and RFC references in CSV, JSON, typeahead.js, TXT, and DAT formats.",
+  "creators": [
+    {
+      "name": "Himpfen, Brandon",
+      "affiliation": "Brandon Himpfen Media"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "http",
+    "http-status-codes",
+    "web-development",
+    "rest-api",
+    "networking",
+    "open-data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/brandondatasets/http-status-codes",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}

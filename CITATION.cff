@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: HTTP Status Codes Dataset
+message: If you use this dataset, please cite it using the metadata from this file.
+type: dataset
+authors:
+  - family-names: Himpfen
+    given-names: Brandon
+repository-code: https://github.com/brandondatasets/http-status-codes
+url: https://github.com/brandondatasets/http-status-codes
+license: MIT
+version: 1.0.0
+date-released: 2026-12-04
+keywords:
+  - http
+  - http-status-codes
+  - web-development
+  - rest-api
+  - open-data

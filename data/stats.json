@@ -1,0 +1,12 @@
+{
+  "record_count": 64,
+  "field_count": 5,
+  "category_counts": {
+    "Informational": 5,
+    "Successful": 10,
+    "Redirection": 9,
+    "Client Error": 29,
+    "Server Error": 11
+  },
+  "generated_utc": "2026-12-04T21:04:40Z"
+}
